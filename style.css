@@ -1,0 +1,74 @@
+body, h1,h2,p{
+    padding: 0%;
+    margin: 0;
+}
+body{
+    background-color: rgb(255, 255, 167);
+    line-height: 1.6;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+header{
+    background-color:  #fac71e;
+    width: 100%;
+    margin: 0;
+    padding: 0%;
+    position: fixed;
+    text-align: center;
+}
+main{
+    padding: 5rem;
+}
+.profile{
+    display: flex;
+    align-items: center;
+    padding: 1rem;
+}
+.photo{
+    flex: 1;
+    padding: 0 2rem;
+}
+.photo img{
+    max-width: 100%;
+    height: auto;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgb(0, 0, 0);
+}
+.about *{
+    padding: 2rem;
+}
+.about-me{
+    flex: 2;
+}
+th,td{
+    text-align: center;
+    padding: 7px;
+    border: 2px solid black;
+}
+table{
+    border-collapse: collapse;
+    background-color: #fff;
+    box-shadow: 0 0 15px black;
+    margin-top: 10px ;
+}
+footer{
+    background-color: #fac71e;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+    font-size: 16px;
+}
+.header-content{
+    display:none;
+    position:absolute;
+    top:100;
+    left:0;
+    background-color: black;
+    z-index:1;
+}
+.subheader-content{
+    position:relative;
+}
+.header-content:hover.subheader-content{
+    display:block;
+}
